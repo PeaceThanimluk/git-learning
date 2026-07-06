@@ -1,1 +1,1 @@
-Hello Git
+console.log("Master");
